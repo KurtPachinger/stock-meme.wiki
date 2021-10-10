@@ -5,12 +5,18 @@ Create a simple design with common options such as fonts, drawing, stencils, use
 
 ### Create
 * Text - fonts, message bubbles
-* File - upload images, draw raster or vector
+* File - upload images
+* File - draw raster
+* File - draw vector
 * Stencil - Font Awesome icons
 
 ### Modify
+* UI hide panel
+* UI dark theme
 * Trash
 * Layer order
-* Color
+* Draw - erase / color
 * Motion - animate.css presets
-* Erase
+* HTTPRelay - Group draw via mcast
+
+![Stock Meme](https://i.ibb.co/3m6WR6p/Stock-Meme.gif)
