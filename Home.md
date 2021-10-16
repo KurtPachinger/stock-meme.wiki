@@ -4,18 +4,18 @@ Welcome to the stock-meme wiki!
 Create a simple design with common options such as fonts, drawing, stencils, user media, and animation presets. Clean UI is easy to customize for special events, features layout toggles, and is mobile-friendly. Uses Interact.js for UX.
 
 ### Create
-* Text - upload, fonts
-* Image - upload, raster, vector, link
-* Stencil - Font Awesome icons
+* Text - upload, font-family
+* Image - upload, raster, vector, links
+* Icon - Font Awesome
 
 ### Modify
-* UI - hide panel, dark theme
+* UI - density, dark scheme
 * Keyboard shortcuts
 * Trash
 * Layer order
 * Draw - erase / color
 * Meta - link, onionskin animations, alt text
-* Motion - animate.css presets
+* Motion - Animate.css presets
 * Render - gif output via DomToImage and GifShot
 * HTTPRelay - Group draw via mcast
 
