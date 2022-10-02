@@ -49,7 +49,7 @@ Initiate a Dropzone for class `.ico` and Draggable `interact.drag`. Add event li
 * `fileMax` (img) -- reduce image size to meet threshold: bytesize, dimensions.
 * `label` -- control ux/ui, set `.mcast.add` effects: animations, asterisk omnibox, etc.
 * `render` (output) -- composite `stage` animation via [domtoimg](https://github.com/tsayen/dom-to-image) > [gifshot](https://yahoo.github.io/gifshot/). Loops 1 second at 1/2 screen resolution.
-* `set` (el, event, val) -- set element attribute by event type and value.
+* `set` (el, event, val) -- set element attribute by event type and value. Detached from event invocation for replication after `mcast`.
 ### `vars`
 * `stage` -- DOM element
 * `tools` -- DOM element
