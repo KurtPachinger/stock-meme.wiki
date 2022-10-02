@@ -33,10 +33,10 @@ Initiate a Dropzone for `.ico` and Draggable `interact.drag`, as well as event l
 * `LZW` -- compress image data for `mcast` using encode/decode
 * `add` (idx, type, opts) --  log events (excluding blacklist) to transmit via `mcast`, and reproduce via `.tools.set` 
 * `log` -- event log for unique user
-* `post` -- POST event log to `.mcast`, and reset events/timestamp
+* `post` -- POST event log to `mcast`, and reset events/timestamp
 * `receive` (fromOldest) -- decode `.mcast.LZW` log, and reproduce events using `.tools.set` or appropriate
-* `url` -- base URI
-* `xhr` -- 
+* `url` -- base URI for `.mcast.xhr`
+* `xhr` -- used by `.mcast.post` and `.mcast.receive`
 ### `stage`
 * `canvas` (el, x, y, col) -- append fillRect or clearRect, per eraser state
 * `click` -- propagates `.stage.draw` and sets active element `.edit`
@@ -49,7 +49,7 @@ Initiate a Dropzone for `.ico` and Draggable `interact.drag`, as well as event l
 * `fileMax` (img) -- reduce image size to meet threshold: bytesize, dimensions.
 * `label` -- control ux/ui, add `sm.mcast` effects
 * `render` (output) -- composite `stage` animation via `domtoimg` > `gifshot`. Settings are for 1 second at 1/2 screen resolution.
-* `set` (el, event, val) -- 
+* `set` (el, event, val) -- set element attribute by event type and value
 ### `vars`
 * `stage` -- DOM element
 * `tools` -- DOM element
