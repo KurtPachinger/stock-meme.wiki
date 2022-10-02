@@ -27,15 +27,15 @@ Create a simple design with common options such as fonts, drawing, stencils, use
 Initiate a Dropzone for `.ico` and Draggable `interact.drag`, as well as event listeners for tool labels via `sm.tools.label`.
 ### `interact`
 * `drag` -- drag, snap, `.mcast.add`
-* `dropzone` -- drop, `.mcast.LZW.encode`, `.mcast.add`
+* `dropzone` -- drop, encode `.mcast.LZW`, `.mcast.add`
 * `resize` -- resize, snap, `.mcast.add`
 ### `mcast`
 * `LZW` -- compress image data for `mcast` using encode/decode
 * `add` (idx, type, opts) --  log events (excluding blacklist) to transmit via `mcast`, and reproduce via `.tools.set` 
 * `log` -- event log for unique user
 * `post` -- POST event log to `.mcast`, and reset events/timestamp
-* `receive` (fromOldest) -- `LZW` decode xhr log entries
-* `url` -- 
+* `receive` (fromOldest) -- decode `.mcast.LZW` log, and reproduce events using `.tools.set` or appropriate
+* `url` -- base URI
 * `xhr` -- 
 ### `stage`
 * `canvas` (el, x, y, col) -- append fillRect or clearRect, per eraser state
