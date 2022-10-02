@@ -24,7 +24,7 @@ Create a simple design with common options such as fonts, drawing, stencils, use
 
 ## `sm`
 ### `init`
-Initiate a Dropzone for `.ico` and Draggable `interact.drag`. Add event listeners for tool labels via `sm.tools.label`. Most assets are [FontAwesome icons](https://fontawesome.com/).
+Initiate a Dropzone for class `.ico` and Draggable `interact.drag`. Add event listeners for tool labels via `sm.tools.label`. Paginated [FontAwesome icons](https://fontawesome.com/).
 ### `interact` -- [InteractJS](https://interactjs.io/)
 * `drag` -- drag, snap, `.mcast.add`
 * `dropzone` -- drop, encode `.mcast.LZW`, `.mcast.add`
