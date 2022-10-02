@@ -30,11 +30,11 @@ Initiate a Dropzone for `.ico` and Draggable `interact.drag`, as well as event l
 * `dropzone` -- drop, `.mcast.LZW.encode`, `.mcast.add`
 * `resize` -- resize, snap, `.mcast.add`
 ### `mcast`
-* `LZW` -- 
-* `add` (idx, type, opts) -- 
-* `log` -- 
-* `post` -- 
-* `receive` (fromOldest) -- 
+* `LZW` -- compress image data for `mcast` using encode/decode
+* `add` (idx, type, opts) --  log events (excluding blacklist) to transmit via `mcast`, and reproduce via `.tools.set` 
+* `log` -- event log for unique user
+* `post` -- POST event log to `.mcast`, and reset events/timestamp
+* `receive` (fromOldest) -- `LZW` decode xhr log entries
 * `url` -- 
 * `xhr` -- 
 ### `stage`
