@@ -47,7 +47,7 @@ Initiate a Dropzone for class `.ico` and Draggable `interact.drag`. Add event li
 * `color` -- colorize `.edit.sel` by type
 * `file` -- input text or image files to `tools`. Images may use `tools.fileMax` to be optimized for `mcast`.
 * `fileMax` (img) -- reduce image size to meet threshold: bytesize, dimensions.
-* `label` -- control ux/ui, add `sm.mcast` effects
+* `label` -- control ux/ui, add `.mcast` effects.
 * `render` (output) -- composite `stage` animation via [domtoimg](https://github.com/tsayen/dom-to-image) > [gifshot](https://yahoo.github.io/gifshot/). Loops 1 second at 1/2 screen resolution.
 * `set` (el, event, val) -- set element attribute by event type and value.
 ### `vars`
