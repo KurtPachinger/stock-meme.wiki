@@ -24,11 +24,11 @@ Create a simple design with common options such as fonts, drawing, stencils, use
 
 ## `sm`
 ### `init`
-
+Initiate a Dropzone for `.ico` and Draggable `interact.drag`, as well as event listeners for tool labels via `sm.tools.label`.
 ### `interact`
-* `drag` -- 
-* `dropzone` -- 
-* `resize` -- 
+* `drag` -- drag, snap, `.mcast.add`
+* `dropzone` -- drop, `.mcast.LZW.encode`, `.mcast.add`
+* `resize` -- resize, snap, `.mcast.add`
 ### `mcast`
 * `LZW` -- 
 * `add` (idx, type, opts) -- 
@@ -38,11 +38,11 @@ Create a simple design with common options such as fonts, drawing, stencils, use
 * `url` -- 
 * `xhr` -- 
 ### `stage`
-* `canvas` (el, x, y, col) -- 
-* `click` -- 
-* `draw` -- 
-* `svg` (el, x, y, col, edit) -- 
-* `type` -- 
+* `canvas` (el, x, y, col) -- append fillRect or clearRect, per eraser state
+* `click` -- propagates `.stage.draw` and sets active element `.edit`
+* `draw` -- propagates `.stage.canvas` or `.stage.svg`, and sets `.mcast.add`
+* `svg` (el, x, y, col, edit) -- append path point
+* `type` -- textarea update or keyboard shortcut, and sets `.mcast.add`
 ### `tools`
 * `color` -- colorize `.edit.sel` by type
 * `file` -- input text or image files to `tools`. Images may use `tools.fileMax` to be optimized for `mcast`.
