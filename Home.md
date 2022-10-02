@@ -48,8 +48,8 @@ Initiate a Dropzone for `.ico` and Draggable `interact.drag`, as well as event l
 * `file` -- input text or image files to `tools`. Images may use `tools.fileMax` to be optimized for `mcast`.
 * `fileMax` (img) -- reduce image size to meet threshold: bytesize, dimensions.
 * `label` -- control ux/ui, add `sm.mcast` effects
-* `render` (output) -- composite `stage` animation via `domtoimg` > `gifshot`. Settings are for 1 second at 1/2 screen resolution.
-* `set` (el, event, val) -- set element attribute by event type and value
+* `render` (output) -- composite `stage` animation via `domtoimg` > `gifshot`. Loops 1 second at 1/2 screen resolution.
+* `set` (el, event, val) -- set element attribute by event type and value.
 ### `vars`
 * `stage` -- DOM element
 * `tools` -- DOM element
