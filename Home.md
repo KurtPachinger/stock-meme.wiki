@@ -25,11 +25,11 @@ Create a simple design with common options such as fonts, drawing, stencils, use
 ## `sm`
 ### `init`
 Initiate a Dropzone for `.ico` and Draggable `interact.drag`, as well as event listeners for tool labels via `sm.tools.label`.
-### `interact`
+### `interact` -- [InteractJS](https://interactjs.io/)
 * `drag` -- drag, snap, `.mcast.add`
 * `dropzone` -- drop, encode `.mcast.LZW`, `.mcast.add`
 * `resize` -- resize, snap, `.mcast.add`
-### `mcast`
+### `mcast` -- [HTTPRelay proxy mcast](https://httprelay.io/features/mcast/)
 * `LZW` -- compress image data for `mcast` using encode/decode
 * `add` (idx, type, opts) --  log events (excluding blacklist) to transmit via `mcast`, and reproduce via `.tools.set` 
 * `log` -- event log for unique user
@@ -48,7 +48,7 @@ Initiate a Dropzone for `.ico` and Draggable `interact.drag`, as well as event l
 * `file` -- input text or image files to `tools`. Images may use `tools.fileMax` to be optimized for `mcast`.
 * `fileMax` (img) -- reduce image size to meet threshold: bytesize, dimensions.
 * `label` -- control ux/ui, add `sm.mcast` effects
-* `render` (output) -- composite `stage` animation via `domtoimg` > `gifshot`. Loops 1 second at 1/2 screen resolution.
+* `render` (output) -- composite `stage` animation via [domtoimg](https://github.com/tsayen/dom-to-image) > [gifshot](https://yahoo.github.io/gifshot/). Loops 1 second at 1/2 screen resolution.
 * `set` (el, event, val) -- set element attribute by event type and value.
 ### `vars`
 * `stage` -- DOM element
